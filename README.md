@@ -27,27 +27,26 @@
 ### `└─$ neofetch --profile iamdigitalharsh`
 
 ```text
-..............                                     harsh@iamdigitalharsh
-            ..,;:ccc,.                             ---------------------
-          ......''';lxO.                           OS: Kali Linux Rolling x86_64
-.....''''..........,:ld;                           Host: India (IST · UTC+05:30)
-           .';;;:::;,,.x,                          Role: GIS Analyst & MCA Scholar (IGNOU)
-      ..'''.            0Xxoc:,.  ...              Degree: BCA (Data Science) -> MCA
-  ....                ,ONkc;,;cokOdc',.            Shell: Python | SQL | C++ | TypeScript
- .                   OMo           ':ddo.          DE: Astro · React · Tailwind · Three.js
-                    dMc               :OO;         WM: Linux · VS Code · Git · Supabase
-                    0M.                 .:o.       Cloud: Azure AI · Google Cloud
-                    ;Wd                            Targets: GIS · Applied AI · LLMs · Startups
-                     ;XO,                          Active Build: aasthakanhajishringaar.com
-                       ,d0Odlc;,..                 Off-Duty: Badminton | Chess | Green Tech
-                           ..',;:cdOOd::,.
-                                    .:d;.':;.
-                                       'd,  .'
-                                         ;l   ..
-                                          .o
-                                            c
-                                            .'
-                                             .
+               :=#%%%%##*-                  harsh@iamdigitalharsh
+             -*@@@@@@@@@@@#-                ---------------------
+           .*@@@@%*++++*#@@@=               OS: Kali Linux Rolling x86_64
+           .%@@#+=-::::::=%@%:              Host: India (IST · UTC+05:30)
+           .#@%+==-::::---=%@-              Role: GIS Analyst & MCA Scholar (IGNOU)
+            =@#****+=:=+++=#%:              Degree: BCA (Data Science) -> MCA
+            .%%*#***+-=+++-*%.              Shell: Python | SQL | C++ | TypeScript
+            .*%+===+=:----:=+.              DE: Astro · React · Tailwind · Three.js
+            -*#+=--=*==-:::=--.             WM: Linux · VS Code · Git · Supabase
+            .+#*++***=+++=-=-:.             Cloud: Azure AI · Google Cloud
+             .-#*+++==----==.               Targets: GIS · Applied AI · LLMs · Startups
+               -**+=+++===+:                Active Build: aasthakanhajishringaar.com
+                +###%%%##+-:                Off-Duty: Badminton | Chess | Green Tech
+              .=*+*##*++=--=-
+         .:=%*-+==+-------%#+-..
+      .:=+#%%@@%=-===----:-=%@@@%#*+-..
+  :=+*#%@@@%@@@@*=-=-----=-+%@@@@@@@@%#*=.
+ .%@@@@@@@@@@@@@#====-:--=-*@%%%%%%%%%@@#.
+.-%@%%@@@@@@@@@@%=-:-=::::-#@%%%%%@@@%%@#:
+:-%@@@@@@@@@@@@@@+:::::.::=%@%%%%@@@@%%@#:
 ```
 
 ---
