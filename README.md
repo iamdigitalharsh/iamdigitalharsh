@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0b0f14,55:13294b,100:367bf0&height=190&section=header&text=root%40iamdigitalharsh:~%23&fontSize=38&fontColor=00d9ff&fontAlignY=40&desc=GIS%20Analyst%20%7C%20MCA%20Scholar%20%7C%20AI%20%26%20Cloud%20Builder&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Kali Terminal Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0b0f14,55:13294b,100:367bf0&height=190&section=header&text=root%40iamdigitalharsh:~%23&fontSize=38&fontColor=00d9ff&fontAlignY=40&desc=GIS%20Analyst%20%7C%20MCA%20Scholar%20%7C%20AI%20%26%20Cloud%20Builder&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="" />
 </p>
 
 <!-- Terminal Prompt Typing SVG -->
