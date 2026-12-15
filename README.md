@@ -10,7 +10,7 @@
   </a>
 </p>
 
-<!-- Clickable Contact & Social Bar -->
+<!-- Clickable Contact & Social Bar (all @iamdigitalharsh) -->
 <p align="center">
   <a href="mailto:work.harshbajpay@gmail.com"><img src="https://img.shields.io/badge/Email-work.harshbajpay%40gmail.com-7aa2f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://harshbajpay.dev"><img src="https://img.shields.io/badge/Portfolio-harshbajpay.dev-9ece6a?style=for-the-badge&logo=googlechrome&logoColor=1a1b27" alt="Portfolio" /></a>
@@ -19,6 +19,14 @@
   <a href="https://x.com/iamdigitalharsh"><img src="https://img.shields.io/badge/X-@iamdigitalharsh-1a1b27?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/iamdigitalharsh"><img src="https://img.shields.io/badge/Instagram-@iamdigitalharsh-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.facebook.com/iamdigitalharsh"><img src="https://img.shields.io/badge/Facebook-iamdigitalharsh-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+</p>
+
+<!-- Theme-Aware Contribution Snake -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamdigitalharsh/iamdigitalharsh/output/github-snake-dark.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/iamdigitalharsh/iamdigitalharsh/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
@@ -72,22 +80,48 @@ currently:
 
 ---
 
-### 📊 Live GitHub Telemetry
+### 🗺️ 3D Isometric Contribution Skyline & Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamdigitalharsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamdigitalharsh&theme=tokyonight&hide_border=true&background=1a1b27" height="175" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <img src="./profile-3d-contrib/profile-green-animate.svg" width="95%" alt="3D Isometric Contribution Skyline" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamdigitalharsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=iamdigitalharsh&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+    <img src="https://github-profile-trophy.vercel.app/?username=iamdigitalharsh&theme=flat&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iamdigitalharsh&theme=tokyo-night&hide_border=true&bg_color=1a1b27" width="95%" alt="Contribution Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=iamdigitalharsh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+    <img src="https://github-readme-stats.vercel.app/api?username=iamdigitalharsh&show_icons=true&theme=default&hide_border=true" height="175" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=iamdigitalharsh&theme=tokyonight&hide_border=true&background=1a1b27" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamdigitalharsh&theme=default&hide_border=true" height="175" alt="GitHub Streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=iamdigitalharsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamdigitalharsh&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  </picture>
 </p>
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" alt="Dev Quote" />
+  </picture>
+</p>
 
 <details>
 <summary><b>🎓 Education, 2026 Roadmap & Philosophy (Click to expand)</b></summary>
