@@ -1,6 +1,6 @@
 <!-- Kali Linux Terminal Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0b0f14,55:13294b,100:367bf0&height=200&section=header&text=root%40iamdigitalharsh:~%23&fontSize=38&fontColor=00d9ff&fontAlignY=40&desc=GIS%20Analyst%20%7C%20MCA%20Scholar%20%7C%20AI%20%26%20Cloud%20Builder&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Kali Terminal Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0b0f14,55:13294b,100:367bf0&height=190&section=header&text=root%40iamdigitalharsh:~%23&fontSize=38&fontColor=00d9ff&fontAlignY=40&desc=GIS%20Analyst%20%7C%20MCA%20Scholar%20%7C%20AI%20%26%20Cloud%20Builder&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Kali Terminal Banner" />
 </p>
 
 <!-- Terminal Prompt Typing SVG -->
@@ -8,6 +8,11 @@
   <a href="https://harshbajpay.dev">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=900&color=00D9FF&center=true&vCenter=true&width=760&lines=%E2%94%8C%E2%94%80%E2%94%80(harsh%E3%8C%AEkali)-%5B~%5D%20%E2%94%94%E2%94%80%24%20./init_geospatial_ai.sh;%5B+%5D%20Turning+Spatial+%26+Tabular+Data+into+Decisions;%5B+%5D%20GIS+%E2%80%A2+LLMs+%E2%80%A2+Cloud+%E2%80%A2+Full-Stack+Engineering;%5B+%5D%20Shipping+Products+from+India+%7C+Always+Rooting+for+Impact" alt="Kali Typing Prompt" />
   </a>
+</p>
+
+<!-- Colorful Kali Blue & Cyan ASCII Portrait + Neofetch Terminal -->
+<p align="center">
+  <img src="./assets/harsh-kali-ascii.svg" width="100%" alt="Harsh Bajpay Colorful Kali ASCII Neofetch" />
 </p>
 
 <!-- Kali Terminal Contact & Recon Links (all @iamdigitalharsh) -->
@@ -23,36 +28,6 @@
 
 ---
 
-<img src="./assets/harsh-kali-pixel.svg" width="220" alt="Harsh Bajpay Pixel Portrait" />
-
-### `┌──(harsh㉿kali)-[~]`
-### `└─$ neofetch --profile iamdigitalharsh`
-
-```text
-               :=#%%%%##*-                  harsh@iamdigitalharsh
-             -*@@@@@@@@@@@#-                ---------------------
-           .*@@@@%*++++*#@@@=               OS: Kali Linux Rolling x86_64
-           .%@@#+=-::::::=%@%:              Host: India (IST · UTC+05:30)
-           .#@%+==-::::---=%@-              Role: GIS Analyst & MCA Scholar (IGNOU)
-            =@#****+=:=+++=#%:              Degree: BCA (Data Science) -> MCA
-            .%%*#***+-=+++-*%.              Shell: Python | SQL | C++ | TypeScript
-            .*%+===+=:----:=+.              DE: Astro · React · Tailwind · Three.js
-            -*#+=--=*==-:::=--.             WM: Linux · VS Code · Git · Supabase
-            .+#*++***=+++=-=-:.             Cloud: Azure AI · Google Cloud
-             .-#*+++==----==.               Targets: GIS · Applied AI · LLMs · Startups
-               -**+=+++===+:                Active Build: aasthakanhajishringaar.com
-                +###%%%##+-:                Off-Duty: Badminton | Chess | Green Tech
-              .=*+*##*++=--=-
-         .:=%*-+==+-------%#+-..
-      .:=+#%%@@%=-===----:-=%@@@%#*+-..
-  :=+*#%@@@%@@@@*=-=-----=-+%@@@@@@@@%#*=.
- .%@@@@@@@@@@@@@#====-:--=-*@%%%%%%%%%@@#.
-.-%@%%@@@@@@@@@@%=-:-=::::-#@%%%%%@@@%%@#:
-:-%@@@@@@@@@@@@@@+:::::.::=%@%%%%@@@@%%@#:
-```
-
----
-
 ### `└─# ls -la ~/deployments`
 
 | Permissions | Target | Stack | Mission |
@@ -63,7 +38,7 @@
 
 ---
 
-### `└─# cat ~/.arsenal`
+### `└─# nmap -sV -O harshbajpay.dev`
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -71,23 +46,31 @@
   </a>
 </p>
 
-```bash
-[+] LANGUAGES  :: Python, SQL, C++, TypeScript, JavaScript, HTML5, CSS3
-[+] DATA / AI  :: Pandas, NumPy, Scikit-Learn, Deep Learning, LLMs, Power BI, Tableau
-[+] SPATIAL    :: GIS Systems, Spatial Data Analysis, Mapping, Location Intelligence
-[+] INFRA      :: Linux, Kali, Azure AI, Google Cloud, Supabase, Git, GitHub
+```text
+Starting Nmap 7.95 ( https://nmap.org ) at IST +05:30
+Nmap scan report for iamdigitalharsh (127.0.0.1)
+
+PORT     STATE SERVICE         VERSION
+22/tcp   open  gis-spatial     GIS Workflows · Spatial Analysis · Location Intel
+80/tcp   open  web-frontend    Astro · React · TypeScript · Tailwind · Three.js
+443/tcp  open  cloud-backend   Supabase · Azure AI · Google Cloud · Linux
+3306/tcp open  data-engine     SQL · Python · Pandas · NumPy · Power BI · Tableau
+5000/tcp open  ai-ml-core      Scikit-Learn · Deep Learning · LLMs · NLP
+8080/tcp open  live-prod       https://aasthakanhajishringaar.com
 ```
 
 ---
 
 ### `└─# watch -n 1 telemetry`
 
-<!-- Kali Cyan/Blue Snake (requires .github/workflows/profile-visuals.yml) -->
 <p align="center">
   <img alt="Contribution Snake" src="https://raw.githubusercontent.com/iamdigitalharsh/iamdigitalharsh/output/github-snake-dark.svg" />
 </p>
 
-<!-- Kali Styled GitHub Stats -->
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D GIS Contribution Skyline" />
+</p>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=iamdigitalharsh&show_icons=true&hide_border=true&bg_color=0b0f14&title_color=367bf0&icon_color=00d9ff&text_color=e6edf3" height="175" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamdigitalharsh&hide_border=true&background=0b0f14&ring=367bf0&fire=00d9ff&currStreakLabel=367bf0&sideLabels=e6edf3&currStreakNum=00d9ff&sideNums=e6edf3&dates=8b949e" height="175" alt="GitHub Streak" />
