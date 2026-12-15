@@ -23,6 +23,8 @@
 
 ---
 
+<img src="./assets/harsh-kali-pixel.svg" width="220" alt="Harsh Bajpay Pixel Portrait" />
+
 ### `┌──(harsh㉿kali)-[~]`
 ### `└─$ neofetch --profile iamdigitalharsh`
 
