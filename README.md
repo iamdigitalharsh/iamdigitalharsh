@@ -14,9 +14,11 @@
 <p align="center">
   <a href="mailto:work.harshbajpay@gmail.com"><img src="https://img.shields.io/badge/Email-work.harshbajpay%40gmail.com-7aa2f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://harshbajpay.dev"><img src="https://img.shields.io/badge/Portfolio-harshbajpay.dev-9ece6a?style=for-the-badge&logo=googlechrome&logoColor=1a1b27" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/iamdigitalharsh"><img src="https://img.shields.io/badge/LinkedIn-Harsh_Bajpay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/iamdigitalharsh"><img src="https://img.shields.io/badge/GitHub-iamdigitalharsh-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/iamdigitalharsh"><img src="https://img.shields.io/badge/LinkedIn-iamdigitalharsh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/iamdigitalharsh"><img src="https://img.shields.io/badge/X-@iamdigitalharsh-1a1b27?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/iamdigitalharsh"><img src="https://img.shields.io/badge/Instagram-@iamdigitalharsh-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/iamdigitalharsh"><img src="https://img.shields.io/badge/Facebook-iamdigitalharsh-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 ---
